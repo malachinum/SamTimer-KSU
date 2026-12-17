@@ -44,3 +44,6 @@ build_release.log
 
 # 规划/分析文档（按需求不纳入版本库）
 docs/
+
+# CI workflow files omitted (GitHub token has no workflow scope)
+.github/
